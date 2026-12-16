@@ -1,6 +1,6 @@
 # SnapSnap LLC
 
-[SnapSnap](https://snapsnap-llc.github.io/) builds reusable video skills for AI agents.
+[SnapSnap](https://snapsnaplabs.com/) builds reusable video skills for AI agents.
 
 - [Launchry](https://launchry.dev/) for product launches and feature demos
 - [Loretry](https://loretry.dev/) for animated explainers

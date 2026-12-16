@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://snapsnap-llc.github.io/sitemap.xml
+Sitemap: https://snapsnaplabs.com/sitemap.xml
