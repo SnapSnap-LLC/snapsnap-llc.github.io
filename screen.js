@@ -130,12 +130,15 @@
     stitch: ['Stitch Loop', 'In this concept demo, a product agent takes a goal, makes a change and tracks the result. The figures are illustrative.'],
     sine: ['How does a circle draw a wave?', 'The moving point’s height traces a sine wave over one full turn. This is an earlier cut of the Loretry example.']
   };
+  // Keep the first cue available even when the video takes all the bandwidth.
+  const captions = document.getElementById('stitch-captions').textContent;
+  const captionURL = URL.createObjectURL(new Blob([captions], {type: 'text/vtt'}));
   function attachCaptions() {
     const track = document.createElement('track');
     track.kind = 'captions';
     track.label = 'English';
     track.srclang = 'en';
-    track.src = 'media/stitch.en.vtt';
+    track.src = captionURL;
     track.default = true;
     movie.append(track);
   }
